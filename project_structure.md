@@ -1,8 +1,8 @@
 job_tracker/
 
 <ul>├── main.py</ul>
-├── database/
-│   └── db.py
+<ul>├── database/</ul>
+   <ul> └── db.py</ul>
 ├── models/
 │   └── job.py
 ├── services/
