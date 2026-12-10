@@ -1,8 +1,8 @@
 job_tracker/
 
-<ul>├── main.py</ul>
-<ul>├── database/</ul>
-   <ul> └── db.py</ul>
+├── main.py
+├── database/
+│   └── db.py
 ├── models/
 │   └── job.py
 ├── services/
@@ -12,6 +12,7 @@ job_tracker/
 ├── tests/
 ├── requirements.txt
 └── README.md
+
 
 Purpose
 database/
