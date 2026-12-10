@@ -2,7 +2,7 @@ import sqlite3
 import os
 
 def create_database():
-    conn = sqlite3.connect("jobs.db")
+    conn = sqlite3.connect("database/jobs.db")
     cursor = conn.cursor()
 
     cursor.execute("""
