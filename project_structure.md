@@ -1,17 +1,14 @@
-job_tracker/
+## Project Structure
 
-├── main.py
-├── database/
-│   └── db.py
-├── models/
-│   └── job.py
-├── services/
-│   └── job_service.py
-├── ui/
-│   └── dashboard.py
-├── tests/
-├── requirements.txt
-└── README.md
+```text
+job_tracker/
+├── main.py          # Entry point
+├── database/        # SQLite logic
+├── models/          # Data models
+├── services/        # Business logic
+├── ui/              # GUI components
+└── tests/           # Unit tests
+```
 
 
 Purpose
