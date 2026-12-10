@@ -1,6 +1,6 @@
 job_tracker/
 
-├── main.py
+<ul>├── main.py</ul>
 ├── database/
 │   └── db.py
 ├── models/
