@@ -1,4 +1,5 @@
 import sqlite3
+import os
 
 def create_database():
     conn = sqlite3.connect("jobs.db")
@@ -20,4 +21,5 @@ def create_database():
 
 if __name__ == "__main__":
     create_database()
-     print("Database created!!!!!")
+    print(os.getcwd())
+    print("Database created!!!!!")
