@@ -9,20 +9,3 @@ job_tracker/
 ├── ui/              # GUI components
 └── tests/           # Unit tests
 ```
-
-
-Purpose
-database/
-Contains SQLite connection and database logic.
-
-models/
-Contains data models.
-
-services/
-Contains business logic.
-
-ui/
-Contains CustomTkinter UI components.
-
-tests/
-Contains unit tests.
